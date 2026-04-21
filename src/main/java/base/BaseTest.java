@@ -9,6 +9,7 @@ import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.Optional;
 import org.testng.annotations.Parameters;
 import utilities.ConfigReader;
 
@@ -33,7 +34,7 @@ public class BaseTest {
 
 @Parameters({"browser"})
 @BeforeMethod
-    public  void launchBrowser(String browser){
+    public  void launchBrowser(@Optional("chrome") String browser){
 
 
     /*
