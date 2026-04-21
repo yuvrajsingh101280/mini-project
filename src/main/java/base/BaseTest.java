@@ -54,7 +54,7 @@ public class BaseTest {
 //            getting the url from configReader file
             String url = ConfigReader.get("base.url");
 
-
+//fixed
             if(browser==null||url==null)
             {
                 throw new RuntimeException("Browser or URL not found in config.properties");
